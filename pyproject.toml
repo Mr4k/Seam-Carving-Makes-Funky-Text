@@ -1,0 +1,12 @@
+[project]
+name = "seamcarving"
+version = "0.1.0"
+description = "Content-aware image resizing via seam carving"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "numba",
+    "tqdm",
+]
